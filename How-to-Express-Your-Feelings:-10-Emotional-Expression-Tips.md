@@ -1,6 +1,6 @@
 Expressing your emotions is crucial to keeping your personal and professional relationships alive and well. Besides helping you connect with people, articulating your feelings will [reduce your stress levels](https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/stress-relievers/art-20047257) and enhance your mental well-being. The following are ten potent tips to help you express your emotions clearly and confidently.
 
-![](https://i.ibb.co/vZrfr0L/1.jpg)
+![](https://i.imgur.com/nuUzteS.jpeg)
 
 ## 1. Understand Your Emotions First
 
